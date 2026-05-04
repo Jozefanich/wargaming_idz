@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="selectPlayer">
+        <div id="select">
+            <input type="text" name="userName" id="userName" placeholder="User name">
+            <input type="button" name="selectUser", id="selectUser" value="Find user">
+        </div>
+        <div id="searchResult"></div>
+        <span id="errormsg"></span>
+    </div>
+    <div id="box" class="hiden">
+        <div id="submit">    
+            <input type="button" value="getPlayerInfo" id="getPlayerInfo">
+            <input type="button" value="getPlayerTanksInfo" id="getPlayerTanksInfo">
+        </div>
+    </div>
+    <span id="requesterror"></span>
+    <div id="requestResult"></div>
+</body>
+</html>

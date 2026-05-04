@@ -1,0 +1,17 @@
+#box{
+    max-width:350px;
+}
+#box  div{
+    display: grid;
+    grid-template-columns: repeat(2, 2fr);
+}
+
+#searchResult{
+    max-height: 300px;
+    width: auto;
+    overflow-y: auto;
+}
+
+.hiden{
+    display: none;
+}
